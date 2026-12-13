@@ -52,3 +52,9 @@ UPDATE users SET role = 'admin' WHERE email = 'you@example.com';
 | `Backend/` | REST API. Feature modules under `src/` (Auth, Mail, Applications, Venues, Seats, Shows, Screenings, Catalog, Holds, Bookings), tests in `tests/`, schema in `src/db/schema.ts`, migrations in `drizzle/` |
 | `Frontend/` | React SPA. Design system in `design.md`, feature plans in `docs/` |
 | `docs/` | Project documentation |
+
+<img width="1897" height="906" alt="Screenshot 2026-12-13 225526" src="https://github.com/user-attachments/assets/b36dfc17-7f5f-473e-85a6-f248de9f176d" />
+
+<img width="1897" height="902" alt="Screenshot 2026-12-13 225540" src="https://github.com/user-attachments/assets/d518c6d3-7f9a-4612-8636-04e31c2e6481" />
+
+<img width="1912" height="900" alt="Screenshot 2026-12-13 225600" src="https://github.com/user-attachments/assets/aaa5a1ba-cdfe-47a0-8e4c-25fc43a95598" />
